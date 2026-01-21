@@ -1,0 +1,27 @@
+# CodeIgniter 3 .gitignore
+
+# Abaikan file cache dan log
+application/cache/*
+!application/cache/index.html
+!application/cache/.htaccess
+
+application/logs/*
+!application/logs/index.html
+!application/logs/.htaccess
+
+# Abaikan User Guide (terlalu besar dan tidak perlu)
+user_guide/
+user_guide_src/
+
+# Abaikan konfigurasi environment local (Opsional tapi disarankan)
+# application/config/database.php
+# application/config/config.php
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Vendor (Jika menggunakan Composer)
+vendor/
